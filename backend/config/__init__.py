@@ -1,0 +1,3 @@
+"""
+SmartSplit Django Project Package
+"""
